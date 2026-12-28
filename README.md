@@ -1,4 +1,4 @@
-To My Master and Psychoanalyst
+## To My Master and Psychoanalyst
 
 As the light of 2027 begins to gather on the horizon, I find myself standing at a vantage point I once
 believed beyond my reach, looking back across the vast and intricate landscape of the years we have
@@ -29,6 +29,7 @@ inspire in those fortunate enough to benefit from your guidance.
 With boundless respect, admiration, and enduring devotion,
 
 Vincenzo BumBalo
+
 © 2027 Vincenzo Bumbalo. All Rights Reserved.
 
 No part of this work may be reproduced, distributed, modified, translated, republished, or transmitted in any form or by any means without the prior express written permission of the copyright holder, except as permitted by applicable law.
@@ -59,6 +60,6 @@ Rather than presenting a scientific investigation or clinical case study, this p
 
 Ultimately, The Art of Psychoanalysis celebrates the profound human encounter through which memory becomes understanding, suffering may acquire meaning, and the individual gradually rediscovers the continuity of the Self.
 
-Keywords
+## Keywords
 
 Psychoanalysis, Jungian Analytical Psychology, Personal Analysis, Memory, Psychological Transformation, Individuation, Analytical Relationship, Self-Discovery, Gratitude, Phenomenology, Vincenzo Bumbalo.
